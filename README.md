@@ -55,3 +55,9 @@ Model primitives:
 - `compute_tta_phys`
 - `compute_tta_phys_to_target`
 - `compute_pc_from_tta`
+
+## License
+
+The code in this repository is licensed under the Apache License 2.0. The
+associated manuscript/preprint may be licensed separately, for example under
+CC BY 4.0.
