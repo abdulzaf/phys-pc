@@ -1,0 +1,20 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "phys-pc"
+version = "0.1.0"
+description = "Reference implementation of physiology-aware pitch-control model primitives"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+]
+
+[project.urls]
+Repository = "https://github.com/abdulzaf/phys-pc"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/physpc"]
