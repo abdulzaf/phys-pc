@@ -1,5 +1,3 @@
-from __future__ import annotations
-
 import math
 
 import numpy as np
@@ -88,4 +86,3 @@ def compute_pc_from_tta(
         p_att /= total
         p_def /= total
     return float(p_att), float(p_def), converged
-

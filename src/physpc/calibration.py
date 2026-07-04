@@ -1,5 +1,3 @@
-from __future__ import annotations
-
 import numpy as np
 from scipy.optimize import curve_fit
 
@@ -189,4 +187,3 @@ def calibrate_g_drain_rate(
     if l_ref <= 0:
         raise ValueError("Anchor load must be positive.")
     return float(1.0 / l_ref)
-

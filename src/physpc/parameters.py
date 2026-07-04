@@ -1,5 +1,3 @@
-from __future__ import annotations
-
 from dataclasses import dataclass
 
 
@@ -86,4 +84,3 @@ MANUSCRIPT_G_CAP_BY_ROLE = {
     "W": 1.411,
     "AMCF": 1.383,
 }
-

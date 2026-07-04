@@ -1,5 +1,3 @@
-from __future__ import annotations
-
 import math
 from dataclasses import dataclass
 
@@ -119,4 +117,3 @@ def compute_tta_phys_to_target(
         rho=rho,
         movement=movement,
     )
-

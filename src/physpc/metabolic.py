@@ -1,5 +1,3 @@
-from __future__ import annotations
-
 import numpy as np
 
 
@@ -55,4 +53,3 @@ def kinematics_from_xy(
     speed = np.hypot(vx, vy)
     accel = np.gradient(speed, time)
     return speed, accel
-

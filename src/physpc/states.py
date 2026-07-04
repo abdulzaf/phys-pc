@@ -1,5 +1,3 @@
-from __future__ import annotations
-
 import numpy as np
 
 from .parameters import AccessScaleParameters, GDrainParameters
@@ -114,4 +112,3 @@ def compute_access_scale(
     g_loss = np.maximum(0.0, 1.0 - cap)
     raw = 1.0 - float(params.g_weight) * g_loss - float(params.acute_weight) * acute_excess
     return np.minimum(1.0, np.maximum(float(params.floor), raw))
-
