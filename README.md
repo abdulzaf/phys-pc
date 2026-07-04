@@ -58,6 +58,4 @@ Model primitives:
 
 ## License
 
-The code in this repository is licensed under the Apache License 2.0. The
-associated manuscript/preprint may be licensed separately, for example under
-CC BY 4.0.
+The code in this repository is licensed under the Apache License 2.0.
